@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+*.h5ad
+*.rds
+*.RData
+*.faiss
+*.npy
+*.pt
+*.ckpt
